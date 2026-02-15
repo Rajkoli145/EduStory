@@ -1,0 +1,398 @@
+[2026-02-11T11:35:04.757Z] --- EduStory AI: Request Received --- 
+[2026-02-11T11:35:04.768Z] Topic: How does Photosynthesis work?, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T11:35:04.768Z] API Key Auth: "Present"
+[2026-02-11T11:35:04.768Z] Sending request to Hugging Face Router for Model: "mistralai/Mistral-7B-Instruct-v0.3"
+[2026-02-11T11:35:05.118Z] --- Hugging Face API Request Failed --- 
+[2026-02-11T11:35:05.119Z] Status: 400
+[2026-02-11T11:35:05.119Z] Data: {
+  "error": {
+    "message": "The requested model 'mistralai/Mistral-7B-Instruct-v0.3' is not a chat model.",
+    "type": "invalid_request_error",
+    "param": "model",
+    "code": "model_not_supported"
+  }
+}
+[2026-02-11T11:37:32.571Z] --- EduStory AI: Request Received --- 
+[2026-02-11T11:37:32.577Z] Topic: How does Photosynthesis work?, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T11:37:32.577Z] API Key Auth: "Present"
+[2026-02-11T11:37:32.577Z] Sending request to Hugging Face Router for Model: "Qwen/Qwen2.5-7B-Instruct"
+[2026-02-11T11:37:42.520Z] Response received. Status: 200
+[2026-02-11T11:37:42.524Z] Success! Generated: "The magical growth of the Sunflower: A Journey Through Photosynthesis"
+[2026-02-11T12:06:15.542Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T12:06:15.546Z] [TTS] Text length: 2899
+[2026-02-11T12:06:15.546Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T12:06:15.546Z] [TTS] Calling Hugging Face TTS... 
+[2026-02-11T12:06:16.883Z] [TTS] --- Hugging Face TTS Failed --- 
+[2026-02-11T12:06:16.884Z] [TTS] Status: 410
+[2026-02-11T12:06:16.885Z] [TTS] Raw Error Data: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T12:07:19.921Z] --- EduStory AI: Request Received --- 
+[2026-02-11T12:07:19.923Z] Topic: What is the Solar System?, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T12:07:19.924Z] API Key Auth: "Present"
+[2026-02-11T12:07:19.924Z] Calling Hugging Face Router... 
+[2026-02-11T12:07:26.942Z] Response received. Status: 200
+[2026-02-11T12:07:26.945Z] --- AI Service Failure --- 
+[2026-02-11T12:07:26.945Z] JSON Parsing Error! Checking raw content in logs. 
+[2026-02-11T12:13:37.264Z] --- EduStory AI: Request Received --- 
+[2026-02-11T12:13:37.270Z] Topic: What is the Solar System?, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T12:13:37.270Z] API Key Auth: "Present"
+[2026-02-11T12:13:37.270Z] Calling Hugging Face Router... 
+[2026-02-11T12:13:45.215Z] Response received. Status: 200
+[2026-02-11T12:13:45.219Z] --- AI Service Failure --- 
+[2026-02-11T12:13:45.220Z] JSON Parsing Error! Checking raw content in logs. 
+[2026-02-11T12:14:16.181Z] --- EduStory AI: Request Received --- 
+[2026-02-11T12:14:16.183Z] Topic: What is the Solar System?, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T12:14:16.183Z] API Key Auth: "Present"
+[2026-02-11T12:14:16.184Z] Calling Hugging Face Router... 
+[2026-02-11T12:14:22.864Z] Response received. Status: 200
+[2026-02-11T12:14:22.866Z] --- AI Service Failure --- 
+[2026-02-11T12:14:22.867Z] JSON Parsing Error! Checking raw content in logs. 
+[2026-02-11T12:17:17.945Z] --- EduStory AI: Request Received --- 
+[2026-02-11T12:17:17.948Z] Topic: What is the Solar System?, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T12:17:17.948Z] API Key Auth: "Present"
+[2026-02-11T12:17:17.948Z] Calling Hugging Face Router... 
+[2026-02-11T12:17:27.833Z] Response received. Status: 200
+[2026-02-11T12:17:27.835Z] --- AI Service Failure --- 
+[2026-02-11T12:17:27.836Z] JSON Parsing Error! Raw content length: 3441
+[2026-02-11T12:17:27.836Z] RAW CONTENT PREVIEW: "{\n  \"title\": \"The Wondrous Voyage of Zara in the Solar System\",\n  \"story\": \"In a galaxy far, far away, there lived a curious young girl named Zara. Zara had a special gift for exploring the vast expanse of the universe. She spent her days reading about planets, stars, and galaxies, but she yearned to explore them firsthand. One day, a magical spaceship from the Solar System Council appeared in her backyard, inviting her on a journey to learn about the wonders of the solar system.\\n\\nZara boarded..."
+[2026-02-11T12:17:27.837Z] FULL RAW CONTENT: "{\n  \"title\": \"The Wondrous Voyage of Zara in the Solar System\",\n  \"story\": \"In a galaxy far, far away, there lived a curious young girl named Zara. Zara had a special gift for exploring the vast expanse of the universe. She spent her days reading about planets, stars, and galaxies, but she yearned to explore them firsthand. One day, a magical spaceship from the Solar System Council appeared in her backyard, inviting her on a journey to learn about the wonders of the solar system.\\n\\nZara boarded the spacecraft, and as they zoomed through the cosmos, the stars twinkled like tiny diamonds. The spacecraft approached the Sun, the central star of the solar system. Zara learned that the Sun is a massive, fiery ball of hydrogen and helium, and it's about 109 times the diameter of Earth. The Sun provides light and warmth to all the planets and moons, making it a crucial part of the solar system.\\n\\nNext, they visited Mercury, the closest planet to the Sun. It's a tiny, rocky world with a scorching surface temperature of about 430 degrees Celsius. Zara marveled at how quickly the temperature can change. On the other side of the Sun, they visited the icy world of Pluto, now officially classified as a dwarf planet. Its surface is covered in frozen methane and nitrogen ice.\\n\\nAfter Pluto, the spacecraft crossed the asteroid belt, a vast region between Mars and Jupiter where millions of rocky objects orbit. Zara noticed many asteroids and comets, some of which were remnants from the early solar system. The spacecraft then arrived at Jupiter, the largest planet in the solar system, which is 11 times wider than Earth. It has a famous red spot, a giant storm that has been raging for hundreds of years.\\n\\nZara's adventure continued on Saturn, where she saw its iconic rings made of ice and rock. The spacecraft then ventured to Uranus and Neptune, the gas giants at the outer edge of the solar system. Uranus is tilted on its side, causing extreme seasons, while Neptune has a deep blue color due to the presence of methane in its atmosphere.\\n\\nAs Zara's journey neared its end, she realized that the solar system is a dynamic and fascinating place. She returned home with a newfound appreciation for the complexity and beauty of our celestial neighborhood. The Solar System Council promised to always keep her informed about the latest discoveries. Zara couldn't wait for her next adventure in the stars!\",\n  \"quiz\": [\n    {\n      \"question\": \"What is the Sun primarily made of?\",\n      \"options\": [\"Hydrogen and Helium\", \"Iron and Oxygen\", \"Sodium and Potassium\", \"Carbon and Nitrogen\"],\n      \"correctAnswer\": \"Hydrogen and Helium\"\n    },\n    {\n      \"question\": \"Which planet is known as the 'Red Planet'?\",\n      \"options\": [\"Mercury\", \"Venus\", \"Mars\", \"Jupiter\"],\n      \"correctAnswer\": \"Mars\"\n    },\n    {\n      \"question\": \"What is a characteristic of Pluto compared to other planets?\",\n      \"options\": [\"It is a gas giant\", \"It has a thick atmosphere\", \"It is a dwarf planet\", \"It is closer to the Sun\"],\n      \"correctAnswer\": \"It is a dwarf planet\"\n    },\n    {\n      \"question\": \"What is the largest planet in our solar system?\",\n      \"options\": [\"Mercury\", \"Jupiter\", \"Saturn\", \"Uranus\"],\n      \"correctAnswer\": \"Jupiter\"\n    },\n    {\n      \"question\": \"Which gas giant is known for its unique blue color?\",\n      \"options\": [\"Mars\", \"Jupiter\", \"Saturn\", \"Neptune\"],\n      \"correctAnswer\": \"Neptune\"\n    }\n  ]\n}"
+[2026-02-11T12:20:49.456Z] --- EduStory AI: Request Received --- 
+[2026-02-11T12:20:49.460Z] Topic: What is the Solar System?, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T12:20:49.460Z] API Key Auth: "Present"
+[2026-02-11T12:20:49.460Z] Calling Hugging Face Router... 
+[2026-02-11T12:21:00.427Z] Response received. Status: 200
+[2026-02-11T12:21:00.430Z] Success! Generated story and quiz. 
+[2026-02-11T12:21:03.214Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T12:21:03.215Z] [TTS] Text length: 3027
+[2026-02-11T12:21:03.215Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T12:21:03.216Z] [TTS] Calling Hugging Face TTS via Router... 
+[2026-02-11T12:21:03.471Z] [TTS] --- Hugging Face TTS Failed --- 
+[2026-02-11T12:21:03.471Z] [TTS] Status: 404
+[2026-02-11T12:21:03.472Z] [TTS] Raw Error Data: "Not Found"
+[2026-02-11T12:24:11.479Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T12:24:11.483Z] [TTS] Text length: 3027
+[2026-02-11T12:24:11.483Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T12:24:11.483Z] [TTS] Calling Hugging Face TTS (microsoft/speecht5_tts) via Router... 
+[2026-02-11T12:24:11.929Z] [TTS] --- Hugging Face TTS Failed --- 
+[2026-02-11T12:24:11.930Z] [TTS] Status: 404
+[2026-02-11T12:24:11.930Z] [TTS] API Error Response: "Not Found"
+[2026-02-11T12:24:23.932Z] --- EduStory AI: Request Received --- 
+[2026-02-11T12:24:23.937Z] Topic: What is the Solar System?, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T12:24:23.938Z] API Key Auth: "Present"
+[2026-02-11T12:24:23.938Z] Calling Hugging Face Router... 
+[2026-02-11T12:24:32.168Z] Response received. Status: 200
+[2026-02-11T12:24:32.170Z] Success! Generated story and quiz. 
+[2026-02-11T12:24:33.754Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T12:24:33.755Z] [TTS] Text length: 2778
+[2026-02-11T12:24:33.755Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T12:24:33.755Z] [TTS] Calling Hugging Face TTS (microsoft/speecht5_tts) via Router... 
+[2026-02-11T12:24:34.565Z] [TTS] --- Hugging Face TTS Failed --- 
+[2026-02-11T12:24:34.566Z] [TTS] Status: 404
+[2026-02-11T12:24:34.566Z] [TTS] API Error Response: "Not Found"
+[2026-02-11T14:14:12.242Z] --- EduStory AI: Request Received --- 
+[2026-02-11T14:14:12.248Z] Topic: Explain Quantum Physics to a 10-year-old, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T14:14:12.248Z] API Key Auth: "Present"
+[2026-02-11T14:14:12.248Z] Calling Hugging Face Router... 
+[2026-02-11T14:14:23.723Z] Response received. Status: 200
+[2026-02-11T14:14:23.728Z] Success! Generated story and quiz. 
+[2026-02-11T14:14:33.010Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T14:14:33.012Z] [TTS] Text length: 3247
+[2026-02-11T14:14:33.012Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T14:14:33.012Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) via legacy API... 
+[2026-02-11T14:14:34.690Z] [TTS] --- Hugging Face TTS Failed --- 
+[2026-02-11T14:14:34.691Z] [TTS] Status: 410
+[2026-02-11T14:14:34.692Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:19:16.789Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T14:19:16.793Z] [TTS] Text length: 3247
+[2026-02-11T14:19:16.794Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T14:19:16.794Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 1/3... 
+[2026-02-11T14:19:17.089Z] [TTS] Attempt 1 failed with status: 410
+[2026-02-11T14:19:17.090Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:19:17.091Z] [TTS] Retrying in 2000ms... 
+[2026-02-11T14:19:19.093Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 2/3... 
+[2026-02-11T14:19:19.366Z] [TTS] Attempt 2 failed with status: 410
+[2026-02-11T14:19:19.367Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:19:19.368Z] [TTS] Retrying in 4000ms... 
+[2026-02-11T14:19:23.371Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 3/3... 
+[2026-02-11T14:19:23.580Z] [TTS] Attempt 3 failed with status: 410
+[2026-02-11T14:19:23.582Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:19:23.583Z] [TTS] --- Hugging Face TTS Failed After All Retries --- 
+[2026-02-11T14:19:28.702Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T14:19:28.703Z] [TTS] Text length: 3247
+[2026-02-11T14:19:28.704Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T14:19:28.704Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 1/3... 
+[2026-02-11T14:19:29.008Z] [TTS] Attempt 1 failed with status: 410
+[2026-02-11T14:19:29.009Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:19:29.010Z] [TTS] Retrying in 2000ms... 
+[2026-02-11T14:19:31.011Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 2/3... 
+[2026-02-11T14:19:31.238Z] [TTS] Attempt 2 failed with status: 410
+[2026-02-11T14:19:31.239Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:19:31.240Z] [TTS] Retrying in 4000ms... 
+[2026-02-11T14:19:35.242Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 3/3... 
+[2026-02-11T14:19:35.487Z] [TTS] Attempt 3 failed with status: 410
+[2026-02-11T14:19:35.488Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:19:35.489Z] [TTS] --- Hugging Face TTS Failed After All Retries --- 
+[2026-02-11T14:33:57.440Z] --- EduStory AI: Request Received --- 
+[2026-02-11T14:33:57.447Z] Topic: Explain Quantum Physics to a 10-year-old, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T14:33:57.448Z] API Key Auth: "Present"
+[2026-02-11T14:33:57.448Z] Calling Hugging Face Router... 
+[2026-02-11T14:34:08.240Z] Response received. Status: 200
+[2026-02-11T14:34:08.245Z] Success! Generated story and quiz. 
+[2026-02-11T14:49:18.244Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T14:49:18.248Z] [TTS] Text length: 2695
+[2026-02-11T14:49:18.249Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T14:49:18.249Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 1/3... 
+[2026-02-11T14:49:20.205Z] [TTS] Attempt 1 failed with status: 410
+[2026-02-11T14:49:20.211Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:49:20.214Z] [TTS] Retrying in 2000ms... 
+[2026-02-11T14:49:22.215Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 2/3... 
+[2026-02-11T14:49:22.466Z] [TTS] Attempt 2 failed with status: 410
+[2026-02-11T14:49:22.468Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:49:22.469Z] [TTS] Retrying in 4000ms... 
+[2026-02-11T14:49:26.472Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 3/3... 
+[2026-02-11T14:49:26.716Z] [TTS] Attempt 3 failed with status: 410
+[2026-02-11T14:49:26.718Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T14:49:26.719Z] [TTS] --- Hugging Face TTS Failed After All Retries --- 
+[2026-02-11T15:10:06.839Z] --- EduStory AI: Request Received --- 
+[2026-02-11T15:10:06.841Z] Topic: Explain Quantum Physics to a 10-year-old, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T15:10:06.841Z] API Key Auth: "Present"
+[2026-02-11T15:10:06.841Z] Calling Hugging Face Router... 
+[2026-02-11T15:10:18.898Z] Response received. Status: 200
+[2026-02-11T15:10:18.903Z] Success! Generated story and quiz. 
+[2026-02-11T15:10:20.759Z] [TTS] --- TTS Request Received --- 
+[2026-02-11T15:10:20.761Z] [TTS] Text length: 3111
+[2026-02-11T15:10:20.761Z] [TTS] WARNING: Text truncated for TTS processing. 
+[2026-02-11T15:10:20.761Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 1/3... 
+[2026-02-11T15:10:21.190Z] [TTS] Attempt 1 failed with status: 410
+[2026-02-11T15:10:21.191Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T15:10:21.192Z] [TTS] Retrying in 2000ms... 
+[2026-02-11T15:10:23.193Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 2/3... 
+[2026-02-11T15:10:23.426Z] [TTS] Attempt 2 failed with status: 410
+[2026-02-11T15:10:23.427Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T15:10:23.428Z] [TTS] Retrying in 4000ms... 
+[2026-02-11T15:10:27.429Z] [TTS] Calling Hugging Face TTS (facebook/mms-tts-eng) - Attempt 3/3... 
+[2026-02-11T15:10:27.663Z] [TTS] Attempt 3 failed with status: 410
+[2026-02-11T15:10:27.665Z] [TTS] API Error Response: "{\"error\":\"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead.\"}"
+[2026-02-11T15:10:27.666Z] [TTS] --- Hugging Face TTS Failed After All Retries --- 
+[2026-02-11T15:16:13.363Z] --- EduStory AI: Request Received --- 
+[2026-02-11T15:16:13.367Z] Topic: Explain Quantum Physics to a 10-year-old, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T15:16:13.367Z] API Key Auth: "Present"
+[2026-02-11T15:16:13.367Z] Calling Hugging Face Router... 
+[2026-02-11T15:16:25.012Z] Response received. Status: 200
+[2026-02-11T15:16:25.015Z] Success! Generated story and quiz. 
+[2026-02-11T15:23:11.713Z] --- EduStory AI: Request Received --- 
+[2026-02-11T15:23:11.720Z] Topic: Explain Quantum Physics to a 10-year-old, Level: Beginner, Tone: Storytelling 
+[2026-02-11T15:23:11.720Z] API Key Auth: "Present"
+[2026-02-11T15:23:11.721Z] Calling Hugging Face Router... 
+[2026-02-11T15:23:22.471Z] Response received. Status: 200
+[2026-02-11T15:23:22.476Z] Success! Generated story and quiz. 
+[2026-02-11T15:23:38.515Z] --- EduStory AI: Request Received --- 
+[2026-02-11T15:23:38.516Z] Topic: Explain Quantum Physics to a 10-year-old, Level: Beginner, Tone: Conversational 
+[2026-02-11T15:23:38.517Z] API Key Auth: "Present"
+[2026-02-11T15:23:38.517Z] Calling Hugging Face Router... 
+[2026-02-11T15:23:50.011Z] Response received. Status: 200
+[2026-02-11T15:23:50.027Z] Success! Generated story and quiz. 
+[2026-02-11T15:28:12.880Z] --- EduStory AI: Request Received --- 
+[2026-02-11T15:28:12.886Z] Topic: Explain Inflation like a Story of a Kingdom, Level: Intermediate, Tone: Storytelling 
+[2026-02-11T15:28:12.886Z] API Key Auth: "Present"
+[2026-02-11T15:28:12.887Z] Calling Hugging Face Router... 
+[2026-02-11T15:28:21.533Z] Response received. Status: 200
+[2026-02-11T15:28:21.537Z] Success! Generated story and quiz. 
+[2026-02-11T16:39:34.721Z] --- EduStory AI: Request Received --- 
+[2026-02-11T16:39:34.725Z] Topic: Teach Recursion using a Time Loop Story, Level: Intermediate, Tone: Fun 
+[2026-02-11T16:39:34.725Z] API Key Auth: "Present"
+[2026-02-11T16:39:34.725Z] Calling Hugging Face Router... 
+[2026-02-11T16:39:54.698Z] Response received. Status: 200
+[2026-02-11T16:39:54.701Z] Success! Generated story and quiz. 
+[2026-02-13T09:34:55.583Z] --- EduStory AI: Request Received --- 
+[2026-02-13T09:34:55.588Z] Topic: Teach Recursion using a Time Loop Story, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T09:34:55.589Z] API Key Auth: "Present"
+[2026-02-13T09:34:55.589Z] Calling Hugging Face Router... 
+[2026-02-13T09:34:58.907Z] Response received. Status: 200
+[2026-02-13T09:34:58.910Z] Success! Generated story and quiz. 
+[2026-02-13T09:37:02.822Z] --- EduStory AI: Request Received --- 
+[2026-02-13T09:37:02.824Z] Topic: Explain Inflation like a Story of a Kingdom, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T09:37:02.825Z] API Key Auth: "Present"
+[2026-02-13T09:37:02.825Z] Calling Hugging Face Router... 
+[2026-02-13T09:37:09.481Z] Response received. Status: 200
+[2026-02-13T09:37:09.486Z] Success! Generated story and quiz. 
+[2026-02-13T09:41:59.018Z] --- EduStory AI: Request Received --- 
+[2026-02-13T09:41:59.025Z] Topic: Explain Inflation like a Story of a Kingdom, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T09:41:59.026Z] API Key Auth: "Present"
+[2026-02-13T09:41:59.026Z] Calling Hugging Face Router... 
+[2026-02-13T09:42:06.917Z] Response received. Status: 200
+[2026-02-13T09:42:06.921Z] Success! Generated story and quiz. 
+[2026-02-13T09:52:43.277Z] --- EduStory AI: Request Received --- 
+[2026-02-13T09:52:43.282Z] Topic: Explain Inflation like a Story of a Kingdom, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T09:52:43.282Z] API Key Auth: "Present"
+[2026-02-13T09:52:43.283Z] Calling Hugging Face Router... 
+[2026-02-13T09:53:06.030Z] Response received. Status: 200
+[2026-02-13T09:53:06.037Z] Success! Generated story and quiz. 
+[2026-02-13T09:54:38.084Z] --- EduStory AI: Request Received --- 
+[2026-02-13T09:54:38.086Z] Topic: Explain Inflation like a Story of a Kingdom, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T09:54:38.086Z] API Key Auth: "Present"
+[2026-02-13T09:54:38.087Z] Calling Hugging Face Router... 
+[2026-02-13T09:54:59.218Z] Response received. Status: 200
+[2026-02-13T09:54:59.223Z] Success! Generated story and quiz. 
+[2026-02-13T10:01:27.955Z] --- EduStory AI: Request Received --- 
+[2026-02-13T10:01:27.958Z] Topic: Explain Inflation like a Story of a Kingdom, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T10:01:27.958Z] API Key Auth: "Present"
+[2026-02-13T10:01:27.958Z] Calling Hugging Face Router... 
+[2026-02-13T10:01:36.011Z] Response received. Status: 200
+[2026-02-13T10:01:36.014Z] Success! Generated story and quiz. 
+[2026-02-13T10:04:17.728Z] --- EduStory AI: Request Received --- 
+[2026-02-13T10:04:17.733Z] Topic: Explain Inflation like a Story of a Kingdom, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T10:04:17.733Z] API Key Auth: "Present"
+[2026-02-13T10:04:17.733Z] Calling Hugging Face Router... 
+[2026-02-13T10:04:27.063Z] Response received. Status: 200
+[2026-02-13T10:04:27.065Z] Success! Generated story and quiz. 
+[2026-02-13T10:06:33.705Z] --- EduStory AI: Request Received --- 
+[2026-02-13T10:06:33.706Z] Topic: History of sushi, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T10:06:33.706Z] API Key Auth: "Present"
+[2026-02-13T10:06:33.707Z] Calling Hugging Face Router... 
+[2026-02-13T10:06:40.351Z] Response received. Status: 200
+[2026-02-13T10:06:40.359Z] Success! Generated story and quiz. 
+[2026-02-13T10:10:33.044Z] --- EduStory AI: Request Received --- 
+[2026-02-13T10:10:33.047Z] Topic: History of sushi, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T10:10:33.047Z] API Key Auth: "Present"
+[2026-02-13T10:10:33.048Z] Calling Hugging Face Router... 
+[2026-02-13T10:10:40.236Z] Response received. Status: 200
+[2026-02-13T10:10:40.240Z] Success! Generated story and quiz. 
+[2026-02-13T10:11:28.053Z] --- EduStory AI: Request Received --- 
+[2026-02-13T10:11:28.054Z] Topic: History of sushi, Level: Intermediate, Tone: Conversational 
+[2026-02-13T10:11:28.055Z] API Key Auth: "Present"
+[2026-02-13T10:11:28.055Z] Calling Hugging Face Router... 
+[2026-02-13T10:11:34.776Z] Response received. Status: 200
+[2026-02-13T10:11:34.781Z] Success! Generated story and quiz. 
+[2026-02-13T10:12:31.154Z] --- EduStory AI: Request Received --- 
+[2026-02-13T10:12:31.155Z] Topic: Sushi Tales: From Rice to Rolling Waves, Level: Beginner, Tone: Storytelling 
+[2026-02-13T10:12:31.156Z] API Key Auth: "Present"
+[2026-02-13T10:12:31.156Z] Calling Hugging Face Router... 
+[2026-02-13T10:12:41.185Z] Response received. Status: 200
+[2026-02-13T10:12:41.189Z] Success! Generated story and quiz. 
+[2026-02-13T10:56:33.531Z] --- EduStory AI: Request Received --- 
+[2026-02-13T10:56:33.537Z] Topic: What is power , Level: Advanced, Tone: Serious 
+[2026-02-13T10:56:33.537Z] API Key Auth: "Present"
+[2026-02-13T10:56:33.537Z] Calling Hugging Face Router... 
+[2026-02-13T10:56:42.597Z] Response received. Status: 200
+[2026-02-13T10:56:42.602Z] Success! Generated story and quiz. 
+[2026-02-13T11:03:13.156Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:03:13.183Z] Topic: History of susui, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T11:03:13.205Z] API Key Auth: "Present"
+[2026-02-13T11:03:13.206Z] Calling Hugging Face Router... 
+[2026-02-13T11:03:22.374Z] Response received. Status: 200
+[2026-02-13T11:03:22.382Z] Success! Generated story and quiz. 
+[2026-02-13T11:03:22.443Z] Database save error: "Story validation failed: quiz.0.correctAnswer: Cast to Number failed for value \"Senpei\" (type string) at path \"correctAnswer\", quiz.1.correctAnswer: Cast to Number failed for value \"Trade routes\" (type string) at path \"correctAnswer\", quiz.2.correctAnswer: Cast to Number failed for value \"Artist\" (type string) at path \"correctAnswer\", quiz.3.correctAnswer: Cast to Number failed for value \"An invasion by a neighboring kingdom\" (type string) at path \"correctAnswer\", quiz.4.correctAnswer: Cast to Number failed for value \"A modern skyscraper\" (type string) at path \"correctAnswer\""
+[2026-02-13T11:03:59.920Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:03:59.932Z] Topic: What is poem, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T11:03:59.933Z] API Key Auth: "Present"
+[2026-02-13T11:03:59.934Z] Calling Hugging Face Router... 
+[2026-02-13T11:04:09.963Z] Response received. Status: 200
+[2026-02-13T11:04:09.966Z] Success! Generated story and quiz. 
+[2026-02-13T11:04:09.991Z] Database save error: "Story validation failed: quiz.0.correctAnswer: Cast to Number failed for value \"A description of a sunset\" (type string) at path \"correctAnswer\", quiz.1.correctAnswer: Cast to Number failed for value \"A poem with 14 lines and a specific rhyme scheme\" (type string) at path \"correctAnswer\", quiz.2.correctAnswer: Cast to Number failed for value \"Epic\" (type string) at path \"correctAnswer\", quiz.3.correctAnswer: Cast to Number failed for value \"It is a form of literature that uses the beauty of language, rhythm, and imagery\" (type string) at path \"correctAnswer\", quiz.4.correctAnswer: Cast to Number failed for value \"To enjoy the beauty and emotion of her words\" (type string) at path \"correctAnswer\""
+[2026-02-13T11:04:22.006Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:04:22.009Z] Topic: What is Power, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T11:04:22.009Z] API Key Auth: "Present"
+[2026-02-13T11:04:22.009Z] Calling Hugging Face Router... 
+[2026-02-13T11:04:29.884Z] Response received. Status: 200
+[2026-02-13T11:04:29.887Z] Success! Generated story and quiz. 
+[2026-02-13T11:04:29.912Z] Database save error: "Story validation failed: quiz.0.correctAnswer: Cast to Number failed for value \"Mechanical power\" (type string) at path \"correctAnswer\", quiz.1.correctAnswer: Cast to Number failed for value \"Electrical power\" (type string) at path \"correctAnswer\", quiz.2.correctAnswer: Cast to Number failed for value \"A mini steam engine\" (type string) at path \"correctAnswer\", quiz.3.correctAnswer: Cast to Number failed for value \"Magnetic power\" (type string) at path \"correctAnswer\", quiz.4.correctAnswer: Cast to Number failed for value \"Each form of power had unique properties and applications\" (type string) at path \"correctAnswer\""
+[2026-02-13T11:06:03.236Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:06:03.241Z] Topic: what is power, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T11:06:03.241Z] API Key Auth: "Present"
+[2026-02-13T11:06:03.241Z] Calling Hugging Face Router... 
+[2026-02-13T11:06:08.650Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:06:08.651Z] Topic: Test Story, Level: Beginner, Tone: Fun 
+[2026-02-13T11:06:08.651Z] API Key Auth: "Present"
+[2026-02-13T11:06:08.651Z] Calling Hugging Face Router... 
+[2026-02-13T11:06:09.728Z] Response received. Status: 200
+[2026-02-13T11:06:09.731Z] Success! Generated story and quiz. 
+[2026-02-13T11:06:09.776Z] Database save error: "Story validation failed: quiz.0.correctAnswer: Cast to Number failed for value \"The ability to change the environment\" (type string) at path \"correctAnswer\", quiz.1.correctAnswer: Cast to Number failed for value \"The importance of responsibility\" (type string) at path \"correctAnswer\", quiz.2.correctAnswer: Cast to Number failed for value \"The necessity of understanding\" (type string) at path \"correctAnswer\", quiz.3.correctAnswer: Cast to Number failed for value \"The importance of responsibility\" (type string) at path \"correctAnswer\", quiz.4.correctAnswer: Cast to Number failed for value \"Power is about understanding and responsible use\" (type string) at path \"correctAnswer\""
+[2026-02-13T11:06:16.303Z] Response received. Status: 200
+[2026-02-13T11:06:16.314Z] Success! Generated story and quiz. 
+[2026-02-13T11:08:44.175Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:08:44.177Z] Topic: What is Power, Level: Beginner, Tone: Storytelling 
+[2026-02-13T11:08:44.178Z] API Key Auth: "Present"
+[2026-02-13T11:08:44.178Z] Calling Hugging Face Router... 
+[2026-02-13T11:08:53.901Z] Response received. Status: 200
+[2026-02-13T11:08:53.946Z] Success! Generated story and quiz. 
+[2026-02-13T11:08:54.012Z] Database save error: "Story validation failed: quiz.0.correctAnswer: Cast to Number failed for value \"The wind moving the leaves\" (type string) at path \"correctAnswer\", quiz.1.correctAnswer: Cast to Number failed for value \"The air moving the wind\" (type string) at path \"correctAnswer\", quiz.2.correctAnswer: Cast to Number failed for value \"The energy the flowers get from the sunlight\" (type string) at path \"correctAnswer\", quiz.3.correctAnswer: Cast to Number failed for value \"The water carving canyons\" (type string) at path \"correctAnswer\", quiz.4.correctAnswer: Cast to Number failed for value \"It is the ability to do work\" (type string) at path \"correctAnswer\""
+[2026-02-13T11:12:51.636Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:12:51.637Z] Topic: What is leaf, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T11:12:51.637Z] API Key Auth: "Present"
+[2026-02-13T11:12:51.637Z] Calling Hugging Face Router... 
+[2026-02-13T11:12:51.934Z] --- AI Service Failure --- 
+[2026-02-13T11:12:51.934Z] Error: "Request failed with status code 410"
+[2026-02-13T11:14:02.415Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:14:02.416Z] Topic: Test, Level: Beginner, Tone: Fun 
+[2026-02-13T11:14:02.416Z] API Key Auth: "Present"
+[2026-02-13T11:14:02.417Z] Calling Hugging Face Router... 
+[2026-02-13T11:14:02.710Z] --- AI Service Failure --- 
+[2026-02-13T11:14:02.710Z] Error: "Request failed with status code 410"
+[2026-02-13T11:14:26.923Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:14:26.923Z] Topic: Test Story, Level: Beginner, Tone: Fun 
+[2026-02-13T11:14:26.923Z] API Key Auth: "Present"
+[2026-02-13T11:14:26.923Z] Calling Hugging Face Router... 
+[2026-02-13T11:14:27.156Z] --- AI Service Failure --- 
+[2026-02-13T11:14:27.157Z] Error: "Request failed with status code 410"
+[2026-02-13T11:14:51.801Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:14:51.803Z] Topic: Test, Level: Beginner, Tone: Fun 
+[2026-02-13T11:14:51.803Z] API Key Auth: "Present"
+[2026-02-13T11:14:51.803Z] Calling Hugging Face Router... 
+[2026-02-13T11:14:52.319Z] --- AI Service Failure --- 
+[2026-02-13T11:14:52.319Z] Error: "Request failed with status code 410"
+[2026-02-13T11:15:19.348Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:15:19.349Z] Topic: Test, Level: Beginner, Tone: Fun 
+[2026-02-13T11:15:19.349Z] API Key Auth: "Present"
+[2026-02-13T11:15:19.349Z] Calling Hugging Face Router... 
+[2026-02-13T11:15:19.638Z] --- AI Service Failure --- 
+[2026-02-13T11:15:19.638Z] Error: "Request failed with status code 410"
+[2026-02-13T11:17:43.676Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:17:43.677Z] Topic: Explain power, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T11:17:43.677Z] API Key Auth: "Present"
+[2026-02-13T11:17:43.677Z] Calling Hugging Face Router... 
+[2026-02-13T11:17:44.079Z] --- AI Service Failure --- 
+[2026-02-13T11:17:44.079Z] Error: "Request failed with status code 410"
+[2026-02-13T11:18:43.728Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:18:43.731Z] Topic: Solar System, Level: Beginner, Tone: Fun 
+[2026-02-13T11:18:43.732Z] API Key Auth: "Present"
+[2026-02-13T11:18:43.732Z] Calling Hugging Face Router... 
+[2026-02-13T11:18:44.053Z] --- AI Service Failure --- 
+[2026-02-13T11:18:44.053Z] Error: "Request failed with status code 410"
+[2026-02-13T11:20:51.627Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:20:51.629Z] Topic: Test Story, Level: Beginner, Tone: Fun 
+[2026-02-13T11:20:51.629Z] API Key Auth: "Present"
+[2026-02-13T11:20:51.629Z] Calling Hugging Face Router... 
+[2026-02-13T11:20:51.982Z] --- AI Service Failure --- 
+[2026-02-13T11:20:51.982Z] Error: "Request failed with status code 410"
+[2026-02-13T11:26:32.494Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:26:32.506Z] Topic: What is the Knowledge, Level: Intermediate, Tone: Storytelling 
+[2026-02-13T11:26:32.507Z] API Key Auth: "Present"
+[2026-02-13T11:26:32.511Z] Calling Hugging Face Router... 
+[2026-02-13T11:26:32.844Z] --- AI Service Failure --- 
+[2026-02-13T11:26:32.845Z] Error: "Request failed with status code 410"
+[2026-02-13T11:36:07.025Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:36:07.031Z] Topic: Test, Level: Beginner, Tone: Fun 
+[2026-02-13T11:36:07.032Z] API Key Auth: "Present"
+[2026-02-13T11:36:07.032Z] Calling Hugging Face Router... 
+[2026-02-13T11:36:08.862Z] --- AI Service Failure --- 
+[2026-02-13T11:36:08.862Z] Error: "Request failed with status code 404"
+[2026-02-13T11:40:18.104Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:40:18.107Z] Topic: Solar System, Level: Beginner, Tone: Fun 
+[2026-02-13T11:40:18.107Z] API Key Auth: "Present"
+[2026-02-13T11:40:18.108Z] Calling Hugging Face Router... 
+[2026-02-13T11:40:18.766Z] --- AI Service Failure --- 
+[2026-02-13T11:40:18.772Z] Error: "Request failed with status code 404"
+[2026-02-13T11:41:52.339Z] --- EduStory AI: Request Received --- 
+[2026-02-13T11:41:52.343Z] Topic: Test, Level: Beginner, Tone: Fun 
+[2026-02-13T11:41:52.343Z] API Key Auth: "Present"
+[2026-02-13T11:41:52.343Z] Calling Hugging Face Router... 
+[2026-02-13T11:41:52.755Z] --- AI Service Failure --- 
+[2026-02-13T11:41:52.755Z] Error: "Request failed with status code 410"
+[2026-02-15T14:17:48.135Z] --- EduStory AI: Request Received --- 
+[2026-02-15T14:17:48.137Z] Topic: Explain statistics to me , Level: Beginner, Tone: Conversational 
+[2026-02-15T14:17:48.137Z] API Key Auth: "Present"
+[2026-02-15T14:17:48.138Z] Calling Hugging Face Serverless Inference... 
+[2026-02-15T14:17:48.693Z] --- AI Service Failure --- 
+[2026-02-15T14:17:48.693Z] Error: {
+  "error": "https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."
+}
