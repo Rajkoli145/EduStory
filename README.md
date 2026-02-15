@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EduStory: Story-Driven Learning
 
-## Getting Started
+EduStory is an educational platform designed to transform complex topics into immersive narrative experiences. The project focuses on "Story-Driven Learning," using narrative structures to make educational content more engaging and memorable.
 
-First, run the development server:
+## Core Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Narrative Generation: Converts topics into age-appropriate stories using natural language models.
+- Audio Integration: Features high-fidelity story narration via ElevenLabs.
+- Knowledge Assessment: Generates interactive quizzes based on story content to validate learning.
+- Claymorphism UI: A custom, tactile design system built for a premium user experience.
+- Authentication: Secure user accounts and data persistence via NextAuth and MongoDB.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Frontend
+- **Framework**: [Next.js 15+](https://nextjs.org/) (App Router)
+- **Library**: [React 19](https://react.dev/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Backend & Database
+- **Runtime**: [Node.js](https://nodejs.org/)
+- **Database**: [MongoDB Atlas](https://www.mongodb.com/atlas)
+- **ORM**: [Mongoose](https://mongoosejs.com/)
+- **Auth**: [NextAuth.js](https://next-auth.js.org/)
 
-## Learn More
+### AI & APIs
+- **LLM**: [Hugging Face Inference API](https://huggingface.co/)
+- **Voice**: [ElevenLabs API](https://elevenlabs.io/)
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Getting Started
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Prerequisites
+To run this project locally, you will need:
+- Node.js 18 or higher
+- A MongoDB Atlas database
+- API keys for Hugging Face and ElevenLabs
 
-## Deploy on Vercel
+### Installation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/edustory.git
+   cd edustory
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Configure Environment Variables:
+   Create a .env.local file in the root directory:
+   ```env
+   HUGGING_FACE_API_KEY=your_key
+   ELEVENLABS_API_KEY=your_key
+   MONGODB_URI=your_mongodb_uri
+   NEXTAUTH_SECRET=your_secret
+   NEXTAUTH_URL=http://localhost:3000
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Design Philosophy
+
+The application utilizes a Claymorphism aesthetic. This approach emphasizes tactile elements through the use of soft rounded corners, high-depth shadows, and inner glows. The goal is to create a digital environment that feels responsive and physically grounded.
+
+---
+
+Developed by Raj koli.
+
+
